@@ -1,0 +1,669 @@
+
+/* Tablets */
+@media (max-width: 900px) {
+
+    .lista-cores {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+}
+
+/* Celulares */
+@media (max-width: 600px) {
+
+    :root {
+        --espacamento-secao: 56px;
+    }
+
+    .identidade-demo {
+        min-height: auto;
+        padding-block: 80px;
+    }
+
+    .descricao {
+        font-size: 1rem;
+    }
+
+    .anotacao {
+        font-size: 1.7rem;
+    }
+
+    .lista-cores {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .amostra-cor {
+        height: 90px;
+    }
+
+    .botao {
+        width: 100%;
+        text-align: center;
+    }
+
+}
+
+/* Acessibilidade: movimento reduzido */
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    .botao {
+        transition: none;
+    }
+
+    .botao-primario:hover {
+        transform: none;
+    }
+
+}
+
+
+/* =========================
+   TABLETS
+========================= */
+
+@media (max-width: 1024px) {
+
+    .hero-conteudo {
+        gap: 36px;
+    }
+
+    .hero-painel {
+        padding: 26px;
+    }
+
+}
+
+/* =========================
+   CELULARES E TABLETS PEQUENOS
+========================= */
+
+@media (max-width: 768px) {
+
+    .cabecalho-conteudo {
+        min-height: 76px;
+    }
+
+    .marca-nome {
+        font-size: 1.2rem;
+    }
+
+    .menu-toggle {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 5px;
+
+        width: 44px;
+        height: 44px;
+
+        padding: 8px;
+        border: 0;
+
+        background: transparent;
+        cursor: pointer;
+    }
+
+    .menu-toggle span {
+        display: block;
+        width: 100%;
+        height: 3px;
+
+        background: var(--cor-off-white);
+        border-radius: 3px;
+    }
+
+    .navegacao {
+        display: none;
+
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+
+        padding: 24px 5%;
+
+        background: var(--cor-quadro);
+        border-top: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .navegacao.ativo {
+        display: block;
+    }
+
+    .menu-lista {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+    }
+
+    .hero {
+        min-height: auto;
+        padding-block: 80px;
+    }
+
+    .hero-conteudo {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+
+    .hero-painel {
+        max-width: 540px;
+        margin-inline: auto;
+        transform: rotate(0deg);
+    }
+
+    .hero-estrela {
+        top: 25px;
+        right: 5%;
+        font-size: 3rem;
+    }
+
+    .hero-asterisco {
+        font-size: 2.5rem;
+    }
+
+}
+
+/* =========================
+   CELULARES
+========================= */
+
+@media (max-width: 480px) {
+
+    .hero {
+        padding-block: 65px;
+    }
+
+    .hero h1 {
+        font-size: 2.6rem;
+    }
+
+    .hero-descricao {
+        font-size: 1rem;
+    }
+
+    .hero-anotacao {
+        font-size: 1.8rem;
+    }
+
+    .hero-painel {
+        padding: 24px 20px;
+        box-shadow: 6px 6px 0 var(--cor-roxo);
+    }
+
+    .hero-painel h2 {
+        font-size: 1.6rem;
+    }
+
+}
+
+/* =========================
+   MOVIMENTO REDUZIDO
+========================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .menu-lista a {
+        transition: none;
+    }
+
+}
+
+
+/* =========================
+   QUEM SOMOS - TABLETS
+========================= */
+
+@media (max-width: 1024px) {
+
+    .quem-somos-conteudo {
+        gap: 40px;
+    }
+
+    .institucional-card {
+        padding: 28px;
+    }
+
+}
+
+/* =========================
+   QUEM SOMOS - CELULARES
+========================= */
+
+@media (max-width: 768px) {
+
+    .quem-somos {
+        padding-block: 70px;
+        scroll-margin-top: 76px;
+    }
+
+    .quem-somos-conteudo {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .quem-somos h2 {
+        font-size: clamp(2rem, 7vw, 3rem);
+    }
+
+    .quem-somos-descricao {
+        font-size: 1rem;
+    }
+
+    .quem-somos-cards {
+        gap: 20px;
+    }
+
+}
+
+/* =========================
+   TELAS PEQUENAS
+========================= */
+
+@media (max-width: 480px) {
+
+    .institucional-card {
+        padding: 24px;
+    }
+
+    .institucional-card h3 {
+        font-size: 1.3rem;
+    }
+
+    .quem-somos-anotacao {
+        font-size: 1.7rem;
+    }
+
+}
+
+/* =========================
+   MOVIMENTO REDUZIDO
+========================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .institucional-card {
+        transition: none;
+    }
+
+    .institucional-card:hover {
+        transform: none;
+    }
+
+}
+
+
+/* =========================
+   PILARES - TABLETS
+========================= */
+
+@media (max-width: 1024px) {
+
+    .pilares-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .pilar-cognicao {
+        grid-column: 1 / -1;
+    }
+
+}
+
+/* =========================
+   PILARES - CELULARES
+========================= */
+
+@media (max-width: 768px) {
+
+    .pilares {
+        padding-block: 70px;
+        scroll-margin-top: 76px;
+    }
+
+    .pilares-cabecalho {
+        margin-bottom: 40px;
+    }
+
+    .pilares-cabecalho p {
+        font-size: 1rem;
+    }
+
+    .pilares-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .pilar-cognicao {
+        grid-column: auto;
+    }
+
+    .pilar-card {
+        padding: 30px 24px;
+    }
+
+}
+
+/* =========================
+   TELAS PEQUENAS
+========================= */
+
+@media (max-width: 480px) {
+
+    .pilares-cabecalho h2 {
+        font-size: 2.1rem;
+    }
+
+    .pilar-card h3 {
+        font-size: 1.6rem;
+    }
+
+}
+
+/* =========================
+   MOVIMENTO REDUZIDO
+========================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .pilar-card {
+        transition: none;
+    }
+
+    .pilar-card:hover {
+        transform: none;
+    }
+
+}
+
+
+/* =========================
+   CRONOGRAMA - TABLETS
+========================= */
+
+@media (max-width: 1024px) {
+
+    .cronograma {
+        gap: 20px;
+    }
+
+    .cronograma-conteudo {
+        padding: 25px;
+    }
+
+}
+
+/* =========================
+   CRONOGRAMA - CELULARES
+========================= */
+
+@media (max-width: 768px) {
+
+    .atividades {
+        padding-block: 70px;
+        scroll-margin-top: 76px;
+    }
+
+    .atividades-cabecalho {
+        margin-bottom: 40px;
+    }
+
+    .atividades-cabecalho p {
+        font-size: 1rem;
+    }
+
+    .cronograma {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .cronograma-topo {
+        min-height: 135px;
+    }
+
+    .atividades-encerramento {
+        margin-top: 45px;
+    }
+
+}
+
+/* =========================
+   TELAS PEQUENAS
+========================= */
+
+@media (max-width: 480px) {
+
+    .atividades-cabecalho h2 {
+        font-size: 2.1rem;
+    }
+
+    .cronograma-topo {
+        padding: 24px;
+    }
+
+    .cronograma-topo h3 {
+        font-size: 1.7rem;
+    }
+
+    .cronograma-conteudo {
+        padding: 24px;
+    }
+
+    .atividades-encerramento {
+        padding: 26px 20px;
+    }
+
+}
+
+/* MOVIMENTO REDUZIDO */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .cronograma-card {
+        transition: none;
+    }
+
+    .cronograma-card:hover {
+        transform: none;
+    }
+
+}
+
+
+/* =========================
+   MOMENTO CULTURAL - TABLETS
+========================= */
+
+@media (max-width: 1024px) {
+
+    .cultural-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cultural-capa {
+        flex-basis: 30%;
+    }
+
+}
+
+/* =========================
+   MOMENTO CULTURAL - CELULARES
+========================= */
+
+@media (max-width: 768px) {
+
+    .momento-cultural {
+        padding-block: 70px;
+        scroll-margin-top: 76px;
+    }
+
+    .cultural-cabecalho {
+        margin-bottom: 40px;
+    }
+
+    .cultural-cabecalho p {
+        font-size: 1rem;
+    }
+
+    .cultural-grid {
+        gap: 24px;
+    }
+
+    .cultural-card {
+        flex-direction: column;
+    }
+
+    .cultural-capa {
+        flex-basis: auto;
+        min-height: 160px;
+    }
+
+    .cultural-conteudo {
+        padding: 24px;
+    }
+
+    .cultural-encerramento {
+        margin-top: 50px;
+    }
+
+}
+
+/* =========================
+   TELAS PEQUENAS
+========================= */
+
+@media (max-width: 480px) {
+
+    .cultural-cabecalho h2 {
+        font-size: 2.1rem;
+    }
+
+    .cultural-card h3 {
+        font-size: 1.25rem;
+    }
+
+    .cultural-capa span {
+        font-size: 4rem;
+    }
+
+    .cultural-encerramento span {
+        font-size: 1.7rem;
+    }
+
+}
+
+/* MOVIMENTO REDUZIDO */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .cultural-card {
+        transition: none;
+    }
+
+    .cultural-card:hover {
+        transform: none;
+    }
+
+}
+
+
+/* =========================
+   FILTROS CULTURAIS - MOBILE
+========================= */
+
+@media (max-width: 480px) {
+
+    .filtros-culturais {
+        gap: 8px;
+        margin-bottom: 30px;
+    }
+
+    .filtro-botao {
+        padding: 10px 16px;
+        font-size: 0.85rem;
+    }
+
+}
+
+
+/* =========================
+   CONTATO E RODAPÉ - TABLETS
+========================= */
+
+@media (max-width: 1024px) {
+
+    .contato-conteudo {
+        gap: 40px;
+    }
+
+    .contato-destaque {
+        padding: 35px 30px;
+    }
+
+}
+
+/* =========================
+   CELULARES
+========================= */
+
+@media (max-width: 768px) {
+
+    .contato {
+        padding-block: 70px;
+        scroll-margin-top: 76px;
+    }
+
+    .contato-conteudo {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .contato-destaque {
+        max-width: 560px;
+        box-shadow: 7px 7px 0 var(--cor-lilas);
+    }
+
+    .rodape-conteudo {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .rodape-inferior {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
+
+/* =========================
+   TELAS PEQUENAS
+========================= */
+
+@media (max-width: 480px) {
+
+    .contato-texto h2 {
+        font-size: 2.1rem;
+    }
+
+    .contato-botao {
+        width: 100%;
+        text-align: center;
+    }
+
+    .contato-destaque {
+        padding: 30px 24px;
+    }
+
+    .contato-destaque h3 {
+        font-size: 1.7rem;
+    }
+
+    .rodape {
+        padding-top: 55px;
+    }
+
+}

@@ -1,0 +1,37 @@
+
+:root {
+
+    /* Cores oficiais */
+    --cor-roxo: #7143ff;
+    --cor-lilas: #9472ff;
+    --cor-amarelo: #ffc700;
+    --cor-dourado: #ffd200;
+    --cor-off-white: #fffefa;
+
+    /* Cores complementares */
+    --cor-quadro: #211b31;
+    --cor-texto: #292335;
+    --cor-texto-claro: #fffefa;
+
+    /* Tipografia */
+    --fonte-titulo: "Bricolage Grotesque", sans-serif;
+    --fonte-texto: "DM Sans", sans-serif;
+    --fonte-manuscrita: "Caveat", cursive;
+
+    /* Espaçamentos */
+    --espacamento-pequeno: 8px;
+    --espacamento-medio: 16px;
+    --espacamento-grande: 32px;
+    --espacamento-secao: 80px;
+
+    /* Bordas */
+    --borda-pequena: 8px;
+    --borda-media: 16px;
+    --borda-arredondada: 999px;
+
+    /* Transições */
+    --transicao-padrao: 0.3s ease;
+
+    /* Largura do conteúdo */
+    --largura-maxima: 1200px;
+}
